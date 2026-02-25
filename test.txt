@@ -1,0 +1,1 @@
+https://www.windsurf.com/profile?response_type=token&client_id=3GUryQ7ldAeKEuD2obYnppsnmj58eP5u&redirect_uri=show-auth-token&state=003cefcd-a281-4cf2-8e7c-59abfc132531&scope=openid+profile+email&prompt=login&redirect_parameters_type=query
